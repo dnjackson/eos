@@ -1,7 +1,7 @@
 ---
 author: "Daniel Jackson"
 title: "Concept state"
-date: "2023-05-16"
+date: "2023-05-23"
 description: ""
 ShowToc: false
 TocOpen: true
@@ -93,6 +93,26 @@ Here are some principles to help you design the state of a concept:
 **Necessity**. Generally, the state should not include components that are not necessary to support the actions. Example: a *Reservation* concept need not store reservations that have been canceled; a *Trash* concept need not store the original location of an item if there is no *restore* action; a *Voting* concept need not store the time at which a vote occurred, if all votes received before some deadline are treated equally.
 
 There is a subtle qualification to this principle. Sometimes it is useful to enrich the state in ways that anticipate future functionality. Example: in a *Moderation* concept, there might be no actions that require storage of posts that have been rejected by a moderator, but it might be sensible to store them anyway if you anticipate adding, for example, functionality that recommends acceptance or rejection based on treatment of prior posts from the same user.
+
+**Relation direction**. The direction in which you declare a relation usually corresponds to the most common direction of lookup. Example: in the *Folder* concept, the relation between folders and the objects they contain would be declared as
+
+	contents: Folder lone -> set Object
+
+and not 
+
+	parent: Object -> lone Folder
+
+since you expect to navigate from a folder to its objects, not vice versa. But like tables in a relational database (and unlike mappings in a programming language), the direction of a relation doesn’t fundamentally matter, and you can always do it either way, so you long as you’re consistent in how you refer to it. Example: if an *Invitation* concept included the relation
+
+	inv: Person -> Person
+
+you would have to make sure that you interpreted it consistently, so that *p.inv* means either the persons invited by *p* or the persons who have invited *p*, but not both!
+
+**Unordered relationships**. Mathematically, a relation is always directed, and corresponds to a set of ordered pairs or arrows between objects. To represent a symmetric, unordered relationship, you can define a symmetric relation that includes pairs in both directions. Example: the *Friend* concept may have a relation
+	
+	friends: User -> User
+
+that contains both *(u1, u2)* and *(u2, u1)* when users *u1* and *u2* are friends.
 
 **Most abstract structures**. The state should not include structural decisions that needlessly complicate the state and limit the freedom of the implementer. In particular, don’t use a sequence (ordering some elements) when a set suffices. Example: you might think that the messages in a *Group* concept should be stored as a sequence, but since none of the actions involve sequence manipulations, and each message can appear only once, a set of messages is better. If you want the concept to contain enough information for messages to be displayed in order, you can associate a date with each message and assume the mapping of the concept to the user interface sorts messages by date.
 
