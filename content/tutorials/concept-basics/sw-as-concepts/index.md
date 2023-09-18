@@ -1,6 +1,7 @@
 ---
 author: "Daniel Jackson"
 title: "Software = concepts"
+weight: 1
 date: "2022-08-23"
 description: ""
 ShowToc: false
