@@ -1,14 +1,14 @@
 ---
 author: "Daniel Jackson"
-title: "Autodesk Workshop"
+title: "Autodesk Concept Design Workshop"
 date: "2024-11-26"
-description: "Schedule with links to slides and other resources"
+description: "Workshop held in Woodinville, WA, in December 2024"
 ShowToc: false
 TocOpen: false
 hideMeta: true # removes date etc from post
-summary: "Schedule with links to slides and other resources"
+summary: "Woodinville, December 2024"
 aliases:
-- /autodesk
+- /autodesk/woodinville
 editPost:
   URL: "https://forum.essenceofsoftware.com"
   Text: "Forum" # edit text
