@@ -15,19 +15,19 @@ editPost:
   appendFilePath: false # to append file path to Edit link
 ---
 
-- [Designing function](./files/designing-function.mp4) (4 mins)
+- [Designing function](https://people.csail.mit.edu/dnj/videos/designing-function.mp4) (4 mins)
 
-- [Eliminating friction](./files/eliminating-friction.mp4) (7 mins)
+- [Eliminating friction](https://people.csail.mit.edu/dnj/videos/eliminating-friction.mp4) (7 mins)
 
-- [Chunking behavior](./files/chunking-behavior.mp4) (5 mins)
+- [Chunking behavior](https://people.csail.mit.edu/dnj/videos/chunking-behavior.mp4) (5 mins)
 
-- [Patterns in software design](./files/patterns-in-software-design.mp4) (6 mins)
+- [Patterns in software design](https://people.csail.mit.edu/dnj/videos/patterns-in-software-design.mp4) (6 mins)
 
-- [Thinking about behavior](./files/thinking-about-behavior.mp4) (6 mins)
+- [Thinking about behavior](https://people.csail.mit.edu/dnj/videos/thinking-about-behavior.mp4) (6 mins)
 
-- [Defining actions](./files/defining-actions.mp4) (8 mins)
+- [Defining actions](https://people.csail.mit.edu/dnj/videos/defining-actions.mp4) (8 mins)
 
-- [Modeling state](./files/modeling-state.mp4) (9 mins)
+- [Modeling state](https://people.csail.mit.edu/dnj/videos/modeling-state.mp4) (9 mins)
 
-- [Separating concerns](./files/separating-concerns.mp4) (8 mins)
+- [Separating concerns](https://people.csail.mit.edu/dnj/videos/separating-concerns.mp4) (8 mins)
 
