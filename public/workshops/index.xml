@@ -12,8 +12,15 @@
     <generator>Hugo -- 0.145.0</generator>
     <language>en</language>
     <copyright>Daniel Jackson</copyright>
-    <lastBuildDate>Thu, 24 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 03 Feb 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://essenceofsoftware.com/workshops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Autodesk Concept Design Tutorials</title>
+      <link>https://essenceofsoftware.com/workshops/autodesk-videos/</link>
+      <pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://essenceofsoftware.com/workshops/autodesk-videos/</guid>
+      <description>Short videos about concept design</description>
+    </item>
     <item>
       <title>Autodesk Concept Design Workshop</title>
       <link>https://essenceofsoftware.com/workshops/autodesk-oslo/</link>
