@@ -21,11 +21,11 @@ editPost:
 |---|---|---|
 |**Time**|**Activity**|**Topics**|
 |10:00|Welcome|_Introductions, goals, schedule, book_|
-|10:15|A new modularity|_AI challenges, concept modularity_|
-|10:45|What software design is about|_Function, patterns, eliminating friction_|
+|10:10|A new modularity|_AI challenges, concept modularity_|
+|10:40|What software design is about|_Function, patterns, eliminating friction_|
 |11:15|Exercise 1|_Functional design of sidecar app_|
 |11:45|Designing with concepts|_Action-state models, concerns, syncs_|
-|12:30|Exercise 2|_Concept design of sidecar app_|
+|12:45|Exercise 2|_Concept design of sidecar app_|
 |1:15|Demo|_Code generation and context_|
 |1:35|Conclusion||
 
