@@ -37,7 +37,7 @@ editPost:
 
 # LLM background document on concept design
 
-<a href="./materials/consolidated-concept-design-background.md" download>Click to download</a>
+<a href="./materials/consolidated-concept-design-background.txt" download>Click to download</a>
 
 # Slides
 
