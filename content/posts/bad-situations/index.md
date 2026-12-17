@@ -132,6 +132,8 @@ I broadened the scenario idea in a series of weekly conversations with Merrick F
 
 I put the "bad situation" idea into practice in my consulting work with Oliver Goldman, a chief architect at Autodesk and author of [Effective Software Architecture: Building Better Software Faster](https://www.informit.com/store/effective-software-architecture-building-better-software-9780138249274) (an excellent source of practical advice on how to actually be a software architect). Oliver has infused concept design into the work of extending and integrating an exceptionally powerful—and often complex—suite of products, and working alongside him and his team has helped me clarify my approach. Jason Oliveira, in particular, connected bad situations to critical user journeys and used the idea insightfully. 
 
+We use bad situations in our undergraduate software design class ([assignment](https://61040.github.io/fa26/assignments/e1/), [lecture](https://61040.github.io/fa26/lectures/how-to-innovate-no-builds.pdf)) to help our students find problems worth solving. The students and teaching staff, especially Eagon Meng and Carmel Schare, have contributed greatly to refining the idea.
+
 In collaboration with Sam Paddock and his team at [Next Gen Learning](https://nxgl.ai), Eagon Meng and I have adapted bad situations for the design of AI agents. Eagon has shown me how to sharpen many concept designs with compelling bad situations, and is now developing a strategy to move more systematically from bad situations to concepts.
 
 Herb Simon's much-quoted line from Sciences of the Artificial,

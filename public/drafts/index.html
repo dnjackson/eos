@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="auto">
 
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -9,17 +9,17 @@
 <meta name="keywords" content="">
 <meta name="description" content="Drafts - The Essence of Software">
 <meta name="author" content="Daniel Jackson">
-<link rel="canonical" href="http://localhost:1313/drafts/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.aa2bfdef797952672daec0a939a38dd67fec418d7067292a61ff5203ea5bb643.css" integrity="sha256-qiv973l5UmctrsCpOaON1n/sQY1wZykqYf9SA&#43;pbtkM=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:1313/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<link rel="canonical" href="https://essenceofsoftware.com/drafts/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.fd268fb19638c9ea9457a1d614de0811156e667d731f6c1234cfe0624abb0345.css" integrity="sha256-/SaPsZY4yeqUV6HWFN4IERVuZn1zH2wSNM/gYkq7A0U=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://essenceofsoftware.com/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://essenceofsoftware.com/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://essenceofsoftware.com/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://essenceofsoftware.com/apple-touch-icon.png">
+<link rel="mask-icon" href="https://essenceofsoftware.com/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/drafts/index.xml">
-<link rel="alternate" hreflang="en" href="http://localhost:1313/drafts/">
+<link rel="alternate" type="application/rss+xml" href="https://essenceofsoftware.com/drafts/index.xml" title="rss">
+<link rel="alternate" hreflang="en" href="https://essenceofsoftware.com/drafts/">
 <noscript>
     <style>
         #theme-toggle,
@@ -40,27 +40,32 @@
                 --code-block-bg: rgb(46, 46, 51);
                 --code-bg: rgb(55, 56, 62);
                 --border: rgb(51, 51, 51);
+                color-scheme: dark;
             }
 
             .list {
                 background: var(--theme);
             }
 
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
+            .toc {
+                background: var(--entry);
             }
         }
 
     </style>
 </noscript>
+<script>
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRQ6HWW3ZW"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -70,17 +75,18 @@
           gtag('js', new Date());
           gtag('config', 'G-WRQ6HWW3ZW');
         }
-      </script><meta property="og:url" content="http://localhost:1313/drafts/">
+      </script><meta property="og:url" content="https://essenceofsoftware.com/drafts/">
   <meta property="og:site_name" content="The Essence of Software">
   <meta property="og:title" content="Drafts">
   <meta property="og:description" content="The Essence of Software: Why Concepts Matter for Great Design">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="website">
-      <meta property="og:image" content="http://localhost:1313/eos-twitter-card.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:1313/eos-twitter-card.png">
-<meta name="twitter:title" content="Drafts">
-<meta name="twitter:description" content="The Essence of Software: Why Concepts Matter for Great Design">
+      <meta property="og:image" content="https://essenceofsoftware.com/eos-twitter-card.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://essenceofsoftware.com/eos-twitter-card.png">
+  <meta name="twitter:title" content="Drafts">
+  <meta name="twitter:description" content="The Essence of Software: Why Concepts Matter for Great Design">
 
 
 <script type="application/ld+json">
@@ -92,66 +98,56 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Drafts",
-      "item": "http://localhost:1313/drafts/"
+      "item": "https://essenceofsoftware.com/drafts/"
     }
   ]
 }
 </script>
 </head>
-
 <body class="list" id="top">
-<script>
-    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
-            <a href="http://localhost:1313/" accesskey="h" title="The Essence of Software (Alt + H)">The Essence of Software</a>
-            <div class="logo-switches">
-            </div>
+            <a href="https://essenceofsoftware.com/" accesskey="h" title="The Essence of Software (Alt + H)">The Essence of Software</a>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
-                <a href="http://localhost:1313/ask/" title="FAQ">
+                <a href="https://essenceofsoftware.com/ask/" title="FAQ">
                     <span>FAQ</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/buy/" title="Buy">
+                <a href="https://essenceofsoftware.com/buy/" title="Buy">
                     <span>Buy</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/reviews/" title="Reviews">
+                <a href="https://essenceofsoftware.com/reviews/" title="Reviews">
                     <span>Reviews</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/author/" title="Author">
+                <a href="https://essenceofsoftware.com/author/" title="Author">
                     <span>Author</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/posts/" title="Blog">
+                <a href="https://essenceofsoftware.com/posts/" title="Blog">
                     <span>Blog</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/tutorials/" title="Tutorials">
+                <a href="https://essenceofsoftware.com/tutorials/" title="Tutorials">
                     <span>Tutorials</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/studies/" title="Case Studies">
+                <a href="https://essenceofsoftware.com/studies/" title="Case Studies">
                     <span>Case Studies</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/subscribe/" title="Subscribe">
+                <a href="https://essenceofsoftware.com/subscribe/" title="Subscribe">
                     <span>Subscribe</span>
                 </a>
             </li>
@@ -170,10 +166,12 @@
   <section class="entry-content">
     <p>It’s been just over two years since the publication of The Essence of Software (EOS). In that time, engaging with readers, consulting and teaching to students and practitioners has given me a new perspective on concept design.
 In a series of notes (of which this is the first), I hope to share some of the respects in which my understanding has evolved. In addition to having a better sense of what matters most, I think I have a greater appreciation of the obstacles that make concept design seem (at the same time!) trivial to some and obscure to others. I also hope to point to some exciting new directions for concept design—in particular how concepts make it easier to exploit LLMs for generating code.
-...</p>
+</p>
   </section>
-  <footer class="entry-footer">1 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to A new take on concept design" href="http://localhost:1313/drafts/concepts-redux/new-take/"></a>
+  <footer class="entry-footer">
+
+<span>1 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to A new take on concept design" href="https://essenceofsoftware.com/drafts/concepts-redux/new-take/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -186,8 +184,10 @@ In a series of notes (of which this is the first), I hope to share some of the r
 So the design of the software is what determines whether or not it fulfills the user’s needs, because if the function is wrong (or confusing), the user won’t be happy. The user interface matters too, but that’s a separate issue (of how the design is presented).
 ...</p>
   </section>
-  <footer class="entry-footer">2 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to What is software design?" href="http://localhost:1313/drafts/concepts-redux/what-is-design/"></a>
+  <footer class="entry-footer">
+
+<span>2 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to What is software design?" href="https://essenceofsoftware.com/drafts/concepts-redux/what-is-design/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -200,8 +200,10 @@ So the design of the software is what determines whether or not it fulfills the 
 From use cases and user stories, concept design takes the idea that software interacts with the world through scenarios that deliver value. From user-centered design (as taught by Don Norman in The Design of Everyday Things), concept design takes the idea that the user interface is a kind of apparition (a “system image” in Norman’s phrasing) that stands between the user and the system, revealing only indirectly the underlying reality. When the user’s understanding (their “mental model”) is not aligned with this reality (the “conceptual model”), the system becomes unusable. From domain-driven design (and its predecessors, such as OMT and JSD), concept design takes the idea that the most stable part of a system’s function may be grounded in structures that already exist in the problem domain. In each of these cases, concept design goes in new directions. Unlike use cases, the scenarios of concept design are not used as specifications. Whereas user-centered design focuses on building the system image that connects the conceptual model to the mental model, concept design focuses on the conceptual model itself. And while domain-driven design looks for existing structures in data, concept design looks for them in function.
 ...</p>
   </section>
-  <footer class="entry-footer">2 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to Building on good ideas" href="http://localhost:1313/drafts/concepts-redux/building-on-ideas/"></a>
+  <footer class="entry-footer">
+
+<span>2 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to Building on good ideas" href="https://essenceofsoftware.com/drafts/concepts-redux/building-on-ideas/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -212,8 +214,10 @@ From use cases and user stories, concept design takes the idea that software int
   <section class="entry-content">
     <p>A Proposal for a Concept-based App Architecture</p>
   </section>
-  <footer class="entry-footer"><span title='2024-08-12 00:00:00 +0000 UTC'>August 12, 2024</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to Concept Architecture" href="http://localhost:1313/drafts/concept-architecture/"></a>
+  <footer class="entry-footer">
+
+<span title='2024-08-12T00:00:00+00:00'>August 12, 2024</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to Concept Architecture" href="https://essenceofsoftware.com/drafts/concept-architecture/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -224,8 +228,10 @@ From use cases and user stories, concept design takes the idea that software int
   <section class="entry-content">
     <p>Notes on the design of concept configurations</p>
   </section>
-  <footer class="entry-footer"><span title='2024-07-30 00:00:00 +0000 UTC'>July 30, 2024</span>&nbsp;·&nbsp;14 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to Concept Configuration" href="http://localhost:1313/drafts/concept-extents/"></a>
+  <footer class="entry-footer">
+
+<span title='2024-07-30T00:00:00+00:00'>July 30, 2024</span>&nbsp;·&nbsp;<span>14 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to Concept Configuration" href="https://essenceofsoftware.com/drafts/concept-extents/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -236,8 +242,10 @@ From use cases and user stories, concept design takes the idea that software int
   <section class="entry-content">
     <p>Notes on design of a GPT-powered tutor</p>
   </section>
-  <footer class="entry-footer"><span title='2023-05-11 00:00:00 +0000 UTC'>May 11, 2023</span>&nbsp;·&nbsp;6 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to Notes on design of a GPT-powered tutor" href="http://localhost:1313/drafts/ai-tutor-v1/"></a>
+  <footer class="entry-footer">
+
+<span title='2023-05-11T00:00:00+00:00'>May 11, 2023</span>&nbsp;·&nbsp;<span>6 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to Notes on design of a GPT-powered tutor" href="https://essenceofsoftware.com/drafts/ai-tutor-v1/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -248,8 +256,10 @@ From use cases and user stories, concept design takes the idea that software int
   <section class="entry-content">
     <p>Notes on design of a GPT-powered tutor</p>
   </section>
-  <footer class="entry-footer"><span title='2023-05-11 00:00:00 +0000 UTC'>May 11, 2023</span>&nbsp;·&nbsp;11 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to Notes on design of a GPT-powered tutor" href="http://localhost:1313/drafts/ai-tutor-v2/"></a>
+  <footer class="entry-footer">
+
+<span title='2023-05-11T00:00:00+00:00'>May 11, 2023</span>&nbsp;·&nbsp;<span>11 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to Notes on design of a GPT-powered tutor" href="https://essenceofsoftware.com/drafts/ai-tutor-v2/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -260,8 +270,10 @@ From use cases and user stories, concept design takes the idea that software int
   <section class="entry-content">
     <p>A Concept Exploration of Noosphere</p>
   </section>
-  <footer class="entry-footer"><span title='2023-05-09 00:00:00 +0000 UTC'>May 9, 2023</span>&nbsp;·&nbsp;14 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to Noosphere concepts" href="http://localhost:1313/drafts/noosphere-v1/"></a>
+  <footer class="entry-footer">
+
+<span title='2023-05-09T00:00:00+00:00'>May 9, 2023</span>&nbsp;·&nbsp;<span>14 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to Noosphere concepts" href="https://essenceofsoftware.com/drafts/noosphere-v1/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -273,8 +285,10 @@ From use cases and user stories, concept design takes the idea that software int
     <p> Strong concepts. Having one or a few core concepts that are embodied in scenarios that deliver what the user needs, overcoming points of pain and friction. For Zoom, that’s the meeting concept. Conceptual clarity. The core concepts of an app have to be conveyed, through the UI and all explanatory material, with clarity and simplicity. It’s probably not possible to do this for a “dual use” app (like Hangouts) that offers multiple concepts (eg, video call and meeting) for the same function. User are also very sensitive to needless complications and distractions in a UI (in Skype’s case, spam and advertisements). Robustness. If the concept implementations are buggy or unreliable, or fail to scale sufficiently, it won’t matter that their design is good. Users will abandon them anyway. Skype suffered from a reputation for bugs and low reliability. Robustness might seem orthogonal to concept design, but it isn’t. Bugs arise because developers get confused about what they’re trying to do, so having fewer, simpler concepts leads to more robust code.
 ...</p>
   </section>
-  <footer class="entry-footer">2 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to " href="http://localhost:1313/drafts/concepts-redux/strong-concepts/"></a>
+  <footer class="entry-footer">
+
+<span>2 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to " href="https://essenceofsoftware.com/drafts/concepts-redux/strong-concepts/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -288,12 +302,14 @@ The operational principle is just a sample scenario, but it includes enough rich
 &lt;create, start, join&#43;, end&gt; where join&#43; means one or more join actions. Another scenario would be this
 ...</p>
   </section>
-  <footer class="entry-footer">4 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to " href="http://localhost:1313/drafts/concepts-redux/the-operational-principle/"></a>
+  <footer class="entry-footer">
+
+<span>4 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to " href="https://essenceofsoftware.com/drafts/concepts-redux/the-operational-principle/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">
-    <a class="next" href="http://localhost:1313/drafts/page/2/">Next »</a>
+    <a class="next" href="https://essenceofsoftware.com/drafts/page/2/">Next »</a>
   </nav>
 </footer>
     </main>
@@ -301,9 +317,9 @@ The operational principle is just a sample scenario, but it includes enough rich
 <footer class="footer">
 
 
-    <span>&copy; 2026 <a href="http://localhost:1313/">Daniel Jackson</a></span>
+    <span>&copy; 2026 <a href="https://essenceofsoftware.com/">Daniel Jackson</a></span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link hidden" id="top-link" accesskey="g">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
         <path d="M12 6H0l6-6z" />
     </svg>
@@ -341,13 +357,7 @@ The operational principle is just a sample scenario, but it includes enough rich
 <script>
     var mybutton = document.getElementById("top-link");
     window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
+        mybutton.classList.toggle("hidden", window.scrollY <= 800);
     };
 
 </script>

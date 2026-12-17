@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
+<html lang="en" dir="auto" data-theme="auto">
 
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -9,17 +9,17 @@
 <meta name="keywords" content="">
 <meta name="description" content="The Essence of Software: Why Concepts Matter for Great Design">
 <meta name="author" content="Daniel Jackson">
-<link rel="canonical" href="http://localhost:1313/categories/cases/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.aa2bfdef797952672daec0a939a38dd67fec418d7067292a61ff5203ea5bb643.css" integrity="sha256-qiv973l5UmctrsCpOaON1n/sQY1wZykqYf9SA&#43;pbtkM=" rel="preload stylesheet" as="style">
-<link rel="icon" href="http://localhost:1313/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
-<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
-<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<link rel="canonical" href="https://essenceofsoftware.com/categories/cases/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.fd268fb19638c9ea9457a1d614de0811156e667d731f6c1234cfe0624abb0345.css" integrity="sha256-/SaPsZY4yeqUV6HWFN4IERVuZn1zH2wSNM/gYkq7A0U=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://essenceofsoftware.com/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://essenceofsoftware.com/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://essenceofsoftware.com/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://essenceofsoftware.com/apple-touch-icon.png">
+<link rel="mask-icon" href="https://essenceofsoftware.com/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/categories/cases/index.xml">
-<link rel="alternate" hreflang="en" href="http://localhost:1313/categories/cases/">
+<link rel="alternate" type="application/rss+xml" href="https://essenceofsoftware.com/categories/cases/index.xml" title="rss">
+<link rel="alternate" hreflang="en" href="https://essenceofsoftware.com/categories/cases/">
 <noscript>
     <style>
         #theme-toggle,
@@ -40,27 +40,32 @@
                 --code-block-bg: rgb(46, 46, 51);
                 --code-bg: rgb(55, 56, 62);
                 --border: rgb(51, 51, 51);
+                color-scheme: dark;
             }
 
             .list {
                 background: var(--theme);
             }
 
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
+            .toc {
+                background: var(--entry);
             }
         }
 
     </style>
 </noscript>
+<script>
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-WRQ6HWW3ZW"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -70,73 +75,64 @@
           gtag('js', new Date());
           gtag('config', 'G-WRQ6HWW3ZW');
         }
-      </script><meta property="og:url" content="http://localhost:1313/categories/cases/">
+      </script><meta property="og:url" content="https://essenceofsoftware.com/categories/cases/">
   <meta property="og:site_name" content="The Essence of Software">
   <meta property="og:title" content="Cases">
   <meta property="og:description" content="The Essence of Software: Why Concepts Matter for Great Design">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="website">
-      <meta property="og:image" content="http://localhost:1313/eos-twitter-card.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://localhost:1313/eos-twitter-card.png">
-<meta name="twitter:title" content="Cases">
-<meta name="twitter:description" content="The Essence of Software: Why Concepts Matter for Great Design">
+      <meta property="og:image" content="https://essenceofsoftware.com/eos-twitter-card.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://essenceofsoftware.com/eos-twitter-card.png">
+  <meta name="twitter:title" content="Cases">
+  <meta name="twitter:description" content="The Essence of Software: Why Concepts Matter for Great Design">
 
 </head>
-
 <body class="list" id="top">
-<script>
-    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
+    <header class="header">
+    <nav class="header-nav">
         <div class="logo">
-            <a href="http://localhost:1313/" accesskey="h" title="The Essence of Software (Alt + H)">The Essence of Software</a>
-            <div class="logo-switches">
-            </div>
+            <a href="https://essenceofsoftware.com/" accesskey="h" title="The Essence of Software (Alt + H)">The Essence of Software</a>
         </div>
-        <ul id="menu">
+        <ul id="menu" class="menu">
             <li>
-                <a href="http://localhost:1313/ask/" title="FAQ">
+                <a href="https://essenceofsoftware.com/ask/" title="FAQ">
                     <span>FAQ</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/buy/" title="Buy">
+                <a href="https://essenceofsoftware.com/buy/" title="Buy">
                     <span>Buy</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/reviews/" title="Reviews">
+                <a href="https://essenceofsoftware.com/reviews/" title="Reviews">
                     <span>Reviews</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/author/" title="Author">
+                <a href="https://essenceofsoftware.com/author/" title="Author">
                     <span>Author</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/posts/" title="Blog">
+                <a href="https://essenceofsoftware.com/posts/" title="Blog">
                     <span>Blog</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/tutorials/" title="Tutorials">
+                <a href="https://essenceofsoftware.com/tutorials/" title="Tutorials">
                     <span>Tutorials</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/studies/" title="Case Studies">
+                <a href="https://essenceofsoftware.com/studies/" title="Case Studies">
                     <span>Case Studies</span>
                 </a>
             </li>
             <li>
-                <a href="http://localhost:1313/subscribe/" title="Subscribe">
+                <a href="https://essenceofsoftware.com/subscribe/" title="Subscribe">
                     <span>Subscribe</span>
                 </a>
             </li>
@@ -155,17 +151,19 @@
   <section class="entry-content">
     <p>Who knew such a simple thing could be so challenging?</p>
   </section>
-  <footer class="entry-footer"><span title='2022-02-24 00:00:00 +0000 UTC'>February 24, 2022</span>&nbsp;·&nbsp;3 min&nbsp;·&nbsp;Daniel Jackson</footer>
-  <a class="entry-link" aria-label="post link to The Class Number Dilemma" href="http://localhost:1313/studies/small/class-numbers/"></a>
+  <footer class="entry-footer">
+
+<span title='2022-02-24T00:00:00+00:00'>February 24, 2022</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Daniel Jackson</span></footer>
+  <a class="entry-link" aria-label="post link to The Class Number Dilemma" href="https://essenceofsoftware.com/studies/small/class-numbers/"></a>
 </article>
     </main>
     
 <footer class="footer">
 
 
-    <span>&copy; 2026 <a href="http://localhost:1313/">Daniel Jackson</a></span>
+    <span>&copy; 2026 <a href="https://essenceofsoftware.com/">Daniel Jackson</a></span>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link hidden" id="top-link" accesskey="g">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
         <path d="M12 6H0l6-6z" />
     </svg>
@@ -203,13 +201,7 @@
 <script>
     var mybutton = document.getElementById("top-link");
     window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
+        mybutton.classList.toggle("hidden", window.scrollY <= 800);
     };
 
 </script>
