@@ -80,10 +80,16 @@
     <loc>http://localhost:1313/tutorials/concept-basics/modularity/</loc>
     <lastmod>2022-09-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/workshops/alliances-2026/</loc>
-    <lastmod>2026-04-26T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/posts/bad-situations/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/workshops/alliances-2026/</loc>
     <lastmod>2026-04-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/workshops/</loc>
@@ -91,9 +97,6 @@
   </url><url>
     <loc>http://localhost:1313/workshops/autodesk-videos/</loc>
     <lastmod>2026-02-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2025-12-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/concepts-and-oop/</loc>
     <lastmod>2025-12-29T00:00:00+00:00</lastmod>

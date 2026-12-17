@@ -3,7 +3,6 @@ author: "Daniel Jackson"
 title: "ACM tech talk"
 date: "2021-11-14"
 description: "Online seminar hosted by ACM on Dec 1, 2021"
-description: ""
 tags: ["markdown", "css", "html", "themes"]
 categories: ["themes", "syntax"]
 series: ["Themes Guide"]
